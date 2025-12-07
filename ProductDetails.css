@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.details-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 20px;
+  margin-left: 60pt;
+}
+
+.gallery {
+  width: 40%;
+}
+
+#mainImage {
+  width: 80%;
+  height: 80%;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.thumbnail-row {
+  display: flex;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.thumb {
+  width: 80px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumb:hover {
+  border: 2px solid #8f00ff;
+}
+
+.product-info {
+  width: 40%;
+  margin-left: 60px;
+}
+
+.product-info h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8f00ff;
+}
+
+.add-cart {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #8f00ff, #ff0080);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.more-details {
+  padding: 40px 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f0f0f0;
+  margin-top: 40px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo and text */
+}
+
+.logo-img {
+  width: 60px;      /* adjust size here */
+  height: auto;
+}
+.hero-logo {
+  width: 150px;        /* adjust size here (big) */
+  height: auto;
+  display: block;
+  margin: 0 auto 20px auto;  /* center + space below logo */
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+.demo-video {
+  width: 350px;      /* Try 260, 240, etc. to make smaller */
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
